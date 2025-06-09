@@ -8,7 +8,7 @@ The LCC Unity SDK is the official development kit provided by Xgrids, supporting
 
 ## How to get?
 
-Please visit [https://developer.xgrids.com](https://developer.xgrids.com/#/download?page=LCC_UNITY_SDK) to get the latest SDK.
+Please follow the release of this repository to get the latest SDK.
 
 ## Features
 
