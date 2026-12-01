@@ -8,7 +8,7 @@
 
 ## SDK简介
 
-LCC Unity SDK 是深圳其域创新科技（XGRIDS）官方提供的 3D Gaussian Splatting（3DGS，高斯泼溅）工业级开发套件。支持从物体级到城市级 3DGS 数据场景的高性能渲染，支持 LCC2、PLY、SPLAT、SPZ、SOG、KSPLAT 等数据格式，可发布到 Windows、Ubuntu、macOS、iOS、Android、VR 等平台，覆盖单场景和多场景实时混合渲染，具备碰撞、高亮、裁剪、重打光、阴影、投影贴花、视频流融合等工业与游戏级功能特性。
+LCC Unity SDK 是深圳其域创新科技（XGRIDS）官方提供的 3D Gaussian Splatting（3DGS，高斯泼溅）工业级开发套件。支持从物体级到城市级3DGS数据场景高性能渲染，支持LCC2、PLY、SPLAT、SPZ、SOG、KSPLAT数据格式，可发布到 Windows、Ubuntu、macOS、iOS、Android、VR（Quest3、Pico4 Ultra、Pico Space pro、Apple Vision Pro、支持OpenXR的设备） 各平台，覆盖单场景和多场景实时混合渲染，具备碰撞、高亮、裁剪、重打光、阴影、投影贴花、视频流融合等工业与游戏级的功能特性。
 
 SDK 目前已开放各类 API 接口 90 余个，功能特性随版本持续完善。
 
@@ -63,6 +63,9 @@ SDK 目前已开放各类 API 接口 90 余个，功能特性随版本持续完�
 | iOS 15 及以上 | 渲染查看、点云切换、射线检测等功能 | ✅ 已支持 |
 | Pico 4 Ultra | 渲染查看、点云切换、射线检测等功能 | ✅ 已支持（同时支持 PCVR 串流与端侧渲染） |
 | Quest 3 | 渲染查看、点云切换、射线检测等功能 | ✅ 已支持（同时支持 PCVR 串流与端侧渲染） |
+| Pico Space Pro | 渲染查看、点云切换、射线检测等功能 | ✅ 已支持 | 同时支持PCVR串流与端侧渲染 |
+| Apple Vision Pro | 渲染查看、点云切换、射线检测等功能 | [x] 暂未支持 | 敬请期待 |
+| OpenXR Device | 渲染查看、点云切换、射线检测等功能 | ✅ 已支持 | 同时支持PCVR串流与端侧渲染 |
 
 ## 支持的 Unity 版本
 
@@ -70,7 +73,7 @@ SDK 目前已开放各类 API 接口 90 余个，功能特性随版本持续完�
 |-----------|--------------|------|
 | Unity 2022.3 LTS | Built-in、URP | ✅ 已支持 |
 | Unity 6000.0 / 6000.1 / 6000.2 / 6000.3 / 6000.4 | URP | ✅ 已支持 |
-| Unity 6000.5 LTS | URP | ✅ 已支持 |
+| Unity 6000.5 / 6000.1 / 6000.6 / 6000.7 LTS |  URP | ✅ 已支持 |
 
 ## 资源
 
