@@ -12,7 +12,7 @@
 ## What is this?
 
 
-LCC Unity SDK is an industrial-grade development kit for 3D Gaussian Splatting (3DGS) officially provided by XGRIDS (Shenzhen Qiyu Innovation Technology). It supports high-performance rendering of object-level to city-level 3DGS data scenes, supports data formats such as LCC2, PLY, SPLAT, SPZ, SOG and KSPLAT, can be deployed to Windows, Ubuntu, macOS, iOS, Android, VR and other platforms, and covers single-scene and multi-scene real-time mixed rendering, with industrial- and game-grade features such as collision, highlighting, clipping, re-lighting, shadows, projected decals and video stream fusion.
+LCC Unity SDK is an industrial-grade development kit for 3D Gaussian Splatting (3DGS) officially provided by XGRIDS (Shenzhen Qiyu Innovation Technology). It supports high-performance rendering of object-level to city-level 3DGS data scenes, supports data formats such as LCC2, PLY, SPLAT, SPZ, SOG and KSPLAT, can be deployed to Windows, Ubuntu, macOS, iOS, Android, VR (Quest3、Pico4 Ultra、Pico Space Pro、Apple Vision Pro、OpenXR supported device) platforms, and covers single-scene and multi-scene real-time mixed rendering, with industrial- and game-grade features such as collision, highlighting, clipping, re-lighting, shadows, projected decals and video stream fusion.
 
 The SDK currently provides more than 90 APIs, and its features keep improving with each version.
 
@@ -67,6 +67,9 @@ The SDK currently provides more than 90 APIs, and its features keep improving wi
 | iOS 15 and later | Rendering, point cloud switching, raycasting, etc. | ✅ Supported |
 | Pico 4 Ultra | Rendering, point cloud switching, raycasting, etc. | ✅ Supported (PCVR streaming & on-device rendering) |
 | Quest 3 | Rendering, point cloud switching, raycasting, etc. | ✅ Supported (PCVR streaming & on-device rendering) |
+| Pico Space Pro | Rendering, point cloud switching, raycasting, etc. | ✅ Supported | Supports both PCVR streaming and on-device rendering |
+| Apple Vision Pro | Rendering, point cloud switching, raycasting, etc. | [x] Not yet supported | Coming soon |
+| OpenXR supported device | Rendering, point cloud switching, raycasting, etc. | ✅ Supported | Supports both PCVR streaming and on-device rendering |
 
 ## Supported Unity Versions
 
@@ -74,7 +77,7 @@ The SDK currently provides more than 90 APIs, and its features keep improving wi
 |-----------|--------------|------|
 | Unity 2022.3 LTS | Built-in, URP | ✅ Supported |
 | Unity 6000.0 / 6000.1 / 6000.2 / 6000.3 / 6000.4 | URP | ✅ Supported |
-| Unity 6000.5 LTS | URP | ✅ Supported |
+| Unity 6000.5 / 6000.6 / 6000.7 LTS | URP | ✅ Supported |
 
 ## Resources
 
